@@ -4,11 +4,11 @@
 
 # OpenFlops Mini for "BDI Aurora" and "PentoGraf"
 
-Compact hardware implementations of a floppy drive emulator (Gotek) based on the open-source [OpenFlops](https://github.com) project.
+Compact hardware implementations of a floppy drive emulator (Gotek) based on the open-source [OpenFlops]([https://github.com](https://github.com/SukkoPera/OpenFlops) project.
 
-The devices are specifically designed for direct slot-in connection to the **BDI Aurora** and **BDI PentoGraf** floppy drive controllers without using a ribbon cable, as well as other ZX-compatible Beta Disk Interfaces (such as [ZX-Spectrum-BDI-TR-DOS-interface](https://github.com)).
+The devices are specifically designed for direct slot-in connection to the [**BDI Aurora**](https://github.com/Alex-2-Graf/Leningrad2-BDI-TR-DOS) and [**BDI PentoGraf**](https://github.com/Alex-2-Graf/PentoGraf-BDI-TR-DOS) floppy drive controllers without using a ribbon cable, as well as other ZX-compatible Beta Disk Interfaces (such as [ZX-Spectrum-BDI-TR-DOS-interface]([https://github.com](https://github.com/Alex-2-Graf/ZX-Spectrum-BDI-TR-DOS-interface))).
 
-![Overview of the devices](https://github.com)
+![Overview of the devices](Images/MicroFlops-BDI-ZX.jpg)
 
 ## Key Features
 
@@ -30,23 +30,27 @@ Both versions are completely identical in schematics, firmware, and components, 
 
 Sits parallel to the main board as a second tier (mezzanine style).
 
-[Schematic](./FDD-L2-PG/FDD-L2-PG.pdf) | [Assembly (iBOM)](./FDD-L2-PG/ibom.html) | [Gerber](./FDD-L2-PG/Gerber)
+[Schematic](Export/FDD-L2-PG/FDD-L2-PG.pdf) | [Assembly (iBOM)](Export/FDD-L2-PG/ibom.html) | [Gerber](Gerber/FDD-L2-PG/Gerber)
 
-![FDD-L2-PG PCB](https://github.com)
-![FDD-L2-PG Assembly](https://github.com)
-![FDD-L2-PG Photo](https://github.com)
+![](Images/FDD-L2-PG-PCB.png)  
+  
+![](Images/FDD-L2-PG-mont.png)  
+  
+![](Images/FDD-L2-PG.jpg)  
 
 ### Version with Straight (Edge) Connector
 
-[Schematic](./FDD-C1-CM/FDD-C1-CM.pdf) | [Assembly (iBOM)](./FDD-C1-CM/ibom.html) | [Gerber](./FDD-C1-CM/Gerber)
+[Schematic](Export/FDD-C1-CM/FDD-C1-CM.pdf) | [Assembly (iBOM)](Export/FDD-C1-CM/ibom.html) | [Gerber](Gerber/FDD-C1-CM/Gerber)
 
-![FDD-C1-CM PCB](https://github.com)
-![FDD-C1-CM Assembly](https://github.com)
-![FDD-C1-CM Photo](https://github.com)
+![](Images/FDD-C1-CM-PCB.png)  
+  
+![](Images/FDD-C1-CM-mont.png)  
+  
+![](Images/FDD-C1-CM.jpg) 
 
 It turned out that installing the straight (edge) version into BDI Aurora / PentoGraf is also quite convenient:
 
-![Straight version installed in BDI Aurora/PentoGraf](https://github.com)
+![Straight version installed in BDI Aurora/PentoGraf](Images/FDD-L2-PG-2.jpg)
 
 ---
 
@@ -54,7 +58,7 @@ It turned out that installing the straight (edge) version into BDI Aurora / Pent
 
 ### 1. Manufacturing and Soldering
 
-* Ready-to-order **Gerber archives** for PCB fabrication are located in the respective folders: [FDD-L2-PG](./FDD-L2-PG/Gerber) and [FDD-C1-CM](./FDD-C1-CM/Gerber).
+* Ready-to-order **Gerber archives** for PCB fabrication are located in the respective folders: [FDD-L2-PG](Gerber/FDD-L2-PG_Gerber.zip) and [FDD-C1-CM](FDD-C1-CM_Gerber.zip).
 * The Bill of Materials (BOM) is available as an interactive HTML file (InteractiveHtmlBom) in each project folder (`ibom.html`).
 
 ### 2. Flashing the Microcontroller
@@ -75,5 +79,5 @@ For proper operation of the 128×64 OLED display, rotary encoder, and drive timi
 * Original project: [OpenFlops](https://github.com) © SukkoPera (**CERN OHL v.1.2** license).
 * Firmware: [FlashFloppy](https://github.com) by **Keir Fraser**.
 * This modification (**MicroFlops-BDI-ZX**) is also distributed under the **CERN Open Hardware Licence v1.2** (see the [`LICENSE`](./LICENSE) file).
-* All key changes relative to the base version are documented in [`CHANGES.md`](./CHANGES.md).
+* All key changes relative to the base version are documented in [`CHANGES.md`](./CHANGES_EN.md).
 * You are free to distribute, modify, and manufacture this device provided that attribution to **Alex-2-Graf** is preserved and any modified PCB source files are published under the same open license.
