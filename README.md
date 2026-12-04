@@ -37,11 +37,11 @@
   
 [Схема](Export/FDD-L2-PG.pdf)  [Монтаж](Export/FDD-L2-PG.html)  [Gerber](Gerber/FDD-L2-PG_Gerber.zip)
 
-[](Images/FDD-L2-PG-PCB.png)  
+![](Images/FDD-L2-PG-PCB.png)  
   
-[](Images/FDD-L2-PG-mont.png)  
+![](Images/FDD-L2-PG-mont.png)  
   
-[](Images/FDD-L2-PG.jpg)  
+![](Images/FDD-L2-PG.jpg)  
   
 ---
   
@@ -49,17 +49,17 @@
 
 [Схема](Export/FDD-C1-CM.pdf)  [Монтаж](Export/FDD-C1-CM.html)  [Gerber](Gerber/FDD-C1-CM_Gerber.zip)
 
-[](Images/FDD-C1-CM-PCB.png)  
+![](Images/FDD-C1-CM-PCB.png)  
   
-[](Images/FDD-C1-CM-mont.png)  
+![](Images/FDD-C1-CM-mont.png)  
   
-[](Images/FDD-C1-CM.jpg)  
+![](Images/FDD-C1-CM.jpg)  
   
 ---
   
 Оказалось установка торцевого в БДИ Авроры/ПентоГрафа тоже достаточно удобна.  
   
-[](Images/FDD-L2-PG-2.jpg)  
+![](Images/FDD-L2-PG-2.jpg)  
   
 ---
   
