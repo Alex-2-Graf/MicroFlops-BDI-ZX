@@ -10,7 +10,7 @@
 Устройства разработаны специально для прямого подключения в контроллер дисковода [**БДИ Аврора**](https://github.com/Alex-2-Graf/Leningrad2-BDI-TR-DOS) и компьютер [**ПентоГраф**](https://github.com/Alex-2-Graf/PentoGraf-BDI-TR-DOS) без использования шлейфа.
 А так же в другие ZX совместимые БДИ типа [ZX-Spectrum-BDI-TR-DOS-interface](https://github.com/Alex-2-Graf/ZX-Spectrum-BDI-TR-DOS-interface)  
   
-![Общее фото устройств](images/MicroFlops-BDI-ZX.jpg)  
+![Общее фото устройств](Images/MicroFlops-BDI-ZX.jpg)  
   
 ---
   
